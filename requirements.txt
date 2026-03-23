@@ -1,0 +1,6 @@
+gradio
+langchain
+langchain-ollama
+langchain-ollama
+pandas
+datasets
